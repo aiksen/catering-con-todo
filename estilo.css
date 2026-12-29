@@ -65,3 +65,4 @@ nav a[aria-current]{color:var(--coral);text-decoration:underline;text-underline-
 .fin{background:var(--crema)}.fin .w{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
 @media(max-width:680px){.cli{grid-template-columns:minmax(0,1fr)}}
 a[href^="https://wa.me"]{white-space:nowrap}
+.oscuro .lema{font-size:22px;font-weight:700;color:var(--naranja);margin-bottom:10px}

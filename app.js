@@ -13,10 +13,23 @@ const linea = (id, max) => limpia($(id).value.replace(/\s+/g, " "), max);
 const hoy = () => { const d = new Date(); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, "0")).join("-"); };
 $("fecha").min = hoy();
 
+// Cada tarjeta enlaza a #cotizar-<tipo>. El tipo se toma de ahí, así también
+// funciona al abrir el enlace en otra pestaña, recargar o volver atrás.
+const elige = hash => {
+  const o = [...$("tipo").options].find(x => x.dataset.k && "#cotizar-" + x.dataset.k === hash);
+  if (!o) return;
+  o.selected = true;
+  $("elegido").textContent = "Elegiste: " + o.text;
+  $("elegido").hidden = false;
+};
 $("tipos").addEventListener("click", e => {
-  const a = e.target.closest("a[data-t]");
-  if (a) $("tipo").value = a.dataset.t;
+  const a = e.target.closest("a");
+  if (a) elige(a.hash);
 });
+$("tipo").addEventListener("change", () => { $("elegido").hidden = true; });
+addEventListener("hashchange", () => elige(location.hash));
+addEventListener("pageshow", () => elige(location.hash));
+elige(location.hash);
 
 $("f").addEventListener("submit", e => {
   e.preventDefault();

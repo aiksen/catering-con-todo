@@ -79,3 +79,4 @@ a[href^="https://wa.me"]{white-space:nowrap}
 .redes svg{width:26px;height:26px;fill:currentColor}.redes a:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}
 .pie{margin:0}.p-izq{--c:#ffc26b}.p-der{--c:#ffc4bb}
 .foto .f-rod{object-position:12% 50%}.foto .f-mat{object-position:50% 100%}.foto .f-cum{object-position:60% 50%}.foto .f-pri{object-position:50% 60%}
+.cielo{position:relative}.ancla{position:absolute;top:0}.elegido{font-size:15px;font-weight:600;color:#0b6470}.elegido[hidden]{display:none}

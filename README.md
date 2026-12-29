@@ -2,7 +2,7 @@
 
 Web de presentación de la empresa de catering de Santiago de Chile [@cateringcontodo](https://www.instagram.com/cateringcontodo/).
 
-Es una sola página, `index.html`, con el logo en `img/`, sin instalación ni compilación: ábrela en el navegador.
+Son dos páginas, `index.html` y `clientes.html`, que comparten `estilo.css` y el logo de `img/`, sin instalación ni compilación: abre `index.html` en el navegador.
 
 ## Pendiente de sustituir
 

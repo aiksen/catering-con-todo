@@ -31,15 +31,15 @@
 
 <section class="band coral"><div class="w opi"><h2>Lo que dicen los clientes</h2><p>Este espacio está reservado para opiniones reales, con el nombre y el evento de cada cliente.</p></div></section>
 
-<section class="band cielo" id="cotizar"><div class="w dos"><div><h2>Cotiza tu evento</h2><p>Rellena lo que sepas. Te preparamos el mensaje para que lo copies y lo envíes por Instagram.</p><p>¿Prefieres escribir directamente? <a href="https://www.instagram.com/cateringcontodo/"><b>@cateringcontodo</b></a></p></div>
+<section class="band cielo" id="cotizar"><div class="w dos"><div><h2>Cotiza tu evento</h2><p>Rellena lo que sepas y se abrirá WhatsApp con tu mensaje listo para enviar.</p><p>¿Prefieres escribir directamente? <a href="https://wa.me/56998206325" target="_blank" rel="noopener"><b>+56 9 9820 6325</b></a></p></div>
 <div><form id="f"><label class="all" for="tipo">Tipo de evento<select id="tipo"></select></label>
 <label for="fecha">Fecha<input id="fecha" type="date"></label><label for="pers">Invitados<input id="pers" type="number" min="1" inputmode="numeric" placeholder="50"></label>
 <label for="lugar">Lugar<input id="lugar" placeholder="Comuna o dirección"></label><label for="nombre">Tu nombre<input id="nombre" autocomplete="name" required></label>
 <label class="all" for="msg">Cuéntanos más<textarea id="msg" placeholder="Tipo de comida, alergias, horario…"></textarea></label>
-<button class="btn all">Preparar mensaje</button>
-<div class="all" id="listo" hidden><label for="texto">Tu mensaje, listo para enviar<textarea id="texto"></textarea></label><div class="links"><button type="button" class="btn alt" id="copiar">Copiar mensaje</button><a href="https://www.instagram.com/cateringcontodo/">Abrir Instagram</a></div><p id="est" role="status" class="nota">Todavía no se ha enviado: cópialo y pégalo en un mensaje de Instagram.</p></div></form></div></div></section>
+<button class="btn all">Enviar por WhatsApp</button>
+<p class="all" id="listo" role="status" hidden>Tu mensaje está listo: pulsa enviar en WhatsApp. Si no se abrió, <a id="abrir" target="_blank" rel="noopener"><b>ábrelo aquí</b></a>.</p></form></div></div></section>
 </main>
-<footer><div class="band"><div class="w"><a class="logo" href="#inicio" style="margin:0"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a><a href="https://www.instagram.com/cateringcontodo/">Instagram: @cateringcontodo</a><a href="#cotizar">Cotiza tu evento</a></div><p class="w firma"><a href="https://aiksen.github.io/blankastudios/" target="_blank" rel="noopener">© Blanka Studios 2026</a></p></div></footer>
+<footer><div class="band"><div class="w"><a class="logo" href="#inicio" style="margin:0"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a><a href="https://wa.me/56998206325" target="_blank" rel="noopener">WhatsApp: +56 9 9820 6325</a><a href="https://www.instagram.com/cateringcontodo/">Instagram: @cateringcontodo</a><a href="#cotizar">Cotiza tu evento</a></div><p class="w firma"><a href="https://aiksen.github.io/blankastudios/" target="_blank" rel="noopener">© Blanka Studios 2026</a></p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i), V='#0d0e10';
@@ -76,8 +76,7 @@ $('gal').innerHTML=G.map(([t,v,k])=>`<figure>${svg(v,k,'Ilustración: '+t)}<figc
 $('tipo').innerHTML=[...T.map(t=>t[0]),'Otro evento'].map(t=>`<option>${t}</option>`).join('');
 $('tipos').addEventListener('click',e=>{const a=e.target.closest('a');if(a)$('tipo').value=a.dataset.t});
 $('f').addEventListener('submit',e=>{e.preventDefault();const v=i=>$(i).value.trim(),f=v('fecha').split('-').reverse().join('/');
-$('texto').value=['Hola, me gustaría pedir una cotización para un evento.','','Evento: '+v('tipo'),f&&'Fecha: '+f,v('pers')&&'Invitados: '+v('pers'),v('lugar')&&'Lugar: '+v('lugar'),v('msg')&&'Detalles: '+v('msg'),'','Gracias,',v('nombre')].filter((x,i)=>x||i==1||i==7).join('\n');
-$('listo').hidden=false;$('est').textContent='Todavía no se ha enviado: cópialo y pégalo en un mensaje de Instagram.';$('texto').focus()});
-$('copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('texto').value);$('est').textContent='Mensaje copiado. Ahora pégalo en Instagram.'}catch{$('texto').select();$('est').textContent='No se pudo copiar solo. El texto está seleccionado: cópialo a mano.'}});
+const url='https://wa.me/56998206325?text='+encodeURIComponent(['Hola, me gustaría pedir una cotización para un evento.','','Evento: '+v('tipo'),f&&'Fecha: '+f,v('pers')&&'Invitados: '+v('pers'),v('lugar')&&'Lugar: '+v('lugar'),v('msg')&&'Detalles: '+v('msg'),'','Gracias,',v('nombre')].filter((x,i)=>x||i==1||i==7).join('\n'));
+$('abrir').href=url;$('listo').hidden=false;window.open(url,'_blank','noopener')});
 }
 </script></body></html>

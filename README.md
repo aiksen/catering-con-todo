@@ -9,6 +9,5 @@ Son dos páginas, `index.html` y `clientes.html`, que comparten `estilo.css` y e
 - Historia de la empresa
 - Fotos de trabajos (ahora hay ilustraciones)
 - Opiniones reales de clientes
-- Teléfono, WhatsApp o correo
 
-El formulario no envía nada: prepara un mensaje para copiarlo y mandarlo por Instagram.
+El formulario abre WhatsApp (+56 9 9820 6325) con el mensaje escrito; el cliente pulsa enviar.

@@ -37,7 +37,7 @@ form{background:#fff;border-radius:24px;padding:clamp(20px,3vw,36px);display:gri
 label{display:grid;gap:6px;font-weight:600;align-content:start}.all{grid-column:1/-1}
 input,select,textarea{width:100%;min-height:48px;padding:11px 13px;border:2px solid #8b90a3;border-radius:12px;background:#fff;color:var(--negro);font:16px Figtree,sans-serif}
 textarea{min-height:104px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--negro)}
-#listo{display:grid;gap:14px}#listo[hidden]{display:none}#listo textarea{min-height:210px;background:#fdf6ea}
+#listo{margin:0}#listo[hidden]{display:none}
 footer{background:var(--negro);color:var(--crema)}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}footer .band{padding-block:44px}footer :focus-visible{outline-color:#fff}
 footer .firma{display:block;text-align:center;font-size:15px;margin-top:26px;padding-top:14px;border-top:1px solid #f6e7cf44}
 footer a:not(.logo){padding:10px 0;display:inline-block}
@@ -57,3 +57,4 @@ nav a[aria-current]{color:var(--coral);text-decoration:underline;text-underline-
 .cli a:focus-visible{outline-offset:-6px}
 .fin{background:var(--crema)}.fin .w{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
 @media(max-width:680px){.cli{grid-template-columns:minmax(0,1fr)}}
+a[href^="https://wa.me"]{white-space:nowrap}

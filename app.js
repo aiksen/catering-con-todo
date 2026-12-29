@@ -43,25 +43,4 @@ $("f").addEventListener("submit", e => {
   $("listo").hidden = false;
   window.open(url.href, "_blank", "noopener,noreferrer");
 });
-
-/* ---------- Instagram ---------- */
-// El perfil va en un marco aislado, sin ejecutar código de Instagram en esta página.
-// Solo se acepta de él un número: la altura que necesita.
-const IG = "https://www.instagram.com", feed = $("feed"), marco = document.createElement("iframe");
-marco.title = "Instagram de @cateringcontodo";
-marco.setAttribute("sandbox", "allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox");
-marco.setAttribute("scrolling", "no");
-marco.className = "carga";
-marco.src = IG + "/cateringcontodo/embed/?cr=1&v=14&wp=" + Math.round(feed.clientWidth * devicePixelRatio)
-  + "&rd=" + encodeURIComponent(location.origin) + "&rp=" + encodeURIComponent(location.pathname);
-addEventListener("message", e => {
-  if (e.origin !== IG || e.source !== marco.contentWindow) return;
-  let m;
-  try { m = JSON.parse(e.data); } catch { return; }
-  const alto = m && m.type === "MEASURE" && m.details ? Number(m.details.height) : 0;
-  if (!(alto >= 100 && alto <= 3000)) return;
-  marco.height = Math.ceil(alto);
-  if (marco.className) { marco.className = ""; feed.querySelector("a").hidden = true; }
-});
-feed.prepend(marco);
 }

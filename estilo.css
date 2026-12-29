@@ -83,3 +83,4 @@ a[href^="https://wa.me"]{white-space:nowrap}
 .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:372px}.par .btn{padding-inline:6px;font-size:clamp(15px,4.4vw,17px)}
 @media(min-width:601px) and (max-width:760px){.par .btn{font-size:14px}}
 @media(max-width:480px){footer .w{flex-direction:column}}
+@media(max-width:350px){.hero h1{font-size:45px}}

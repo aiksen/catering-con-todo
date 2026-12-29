@@ -3,10 +3,10 @@
 <title>Catering con Todo</title>
 <meta name="claude:search" content="Web de presentación de Catering con Todo, catering en Santiago de Chile: tipos de eventos, forma de trabajar, galería y formulario para preparar una cotización. Versión de muestra con mesa ilustrada y los colores del logo: negro, coral, celeste y naranja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Catering en Santiago de Chile para matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
+<meta name="description" content="Catering en Santiago de Chile para rodajes, matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
 <link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=e18f2c80">
+<link rel="stylesheet" href="estilo.css?v=bec4ac11">
 </head><body>
 <div class="aviso"><p>Versión de muestra: faltan más fotos reales y parte de los textos es provisional.</p></div>
 <header><a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a>
@@ -14,7 +14,7 @@
 <a class="btn" href="#cotizar" aria-label="Cotiza tu evento"><span>Cotiza<span class="mas"> tu evento</span></span></a></header>
 <main>
 <section class="hero" id="inicio"><div><h1>Catering para celebrar con todo</h1>
-<p>Matrimonios, empresas, cumpleaños y eventos privados en Santiago de Chile. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
+<p>Rodajes, empresas, matrimonios, cumpleaños y eventos privados en Santiago de Chile. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
 <div class="links"><a class="btn" href="#cotizar">Cotiza tu evento</a><a href="#trabajos">Ver trabajos</a></div></div>
 <div class="mesa" id="mesa"></div></section>
 
@@ -69,7 +69,8 @@ const tela=(a,b,s=40)=>{const i='t'+n++;return `<defs><pattern id="${i}" width="
 const cub=`<g opacity=".28" transform="translate(5 7)" fill="${V}"><rect x="-4" y="0" width="8" height="90" rx="4"/></g><rect x="-4" y="0" width="8" height="90" rx="4" fill="#e9e3e6"/><path d="M-14-62V-18Q-14 4 0 4T14-18V-62H9V-24H3V-62H-3V-24H-9V-62Z" fill="#fff"/>`;
 const svg=(vb,k,t)=>`<svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" ${t?`role="img" aria-label="${t}"`:'aria-hidden="true"'}>${k}</svg>`;
 $('mesa').innerHTML=svg('0 0 760 680',tela('#fff3e2','#ff7360',42)+g(380,335,1.55,-12,D.arroz)+g(110,140,1.12,10,D.ensalada)+g(655,120,1.12,0,D.fruta)+g(120,560,1.1,14,D.canapes)+g(640,560,1.2,20,D.brochetas)+g(385,75,.62,0,D.olivas)+g(385,620,.72,0,D.pan)+g(85,345,.55,0,D.copa)+g(690,335,.55,0,D.copa)+g(515,105,.85,12,cub)+g(500,600,.85,-10,cub),'Ilustración de una mesa llena vista desde arriba, con arroz, ensalada, canapés, brochetas, pan y tarta de fruta');
-const T=[['Matrimonios','Matrimonios y recepciones','Del cóctel a la torta, con un menú pensado para los dos.','<img src="img/matrimonios.jpg" alt="Mesas redondas con flores y luces al atardecer" width="260" height="309" style="object-position:50% 100%"><span class="ref">Foto de referencia</span>'],
+const T=[['Rodajes y producciones','Catering en locaciones de grabación','Comida para el equipo, directo en la locación.','<img src="img/rodajes.svg" alt="Ilustración de una cámara de cine y una bandeja servida" width="640" height="400" style="object-position:60% 50%">'],
+['Matrimonios','Matrimonios y recepciones','Del cóctel a la torta, con un menú pensado para los dos.','<img src="img/matrimonios.jpg" alt="Mesas redondas con flores y luces al atardecer" width="260" height="309" style="object-position:50% 100%"><span class="ref">Foto de referencia</span>'],
 ['Empresas','Eventos y reuniones','Desayunos, almuerzos de equipo y lanzamientos.','<img src="img/empresas.jpg" alt="Mesa larga servida para un almuerzo de empresa, con platos, copas y cubiertos" width="798" height="815">'],
 ['Cumpleaños','Cumpleaños y fiestas','Comida para compartir, en casa o donde lo celebres.','<img src="img/cumpleanos.jpg" alt="Torta de chocolate con virutas" width="548" height="548" style="object-position:60% 50%"><span class="ref">Foto de referencia</span>'],
 ['Eventos privados','Celebraciones y cenas privadas','Aniversarios, cenas y reuniones con familia o amigos.','<img src="img/privados.jpg" alt="Mesa servida en un comedor con lámpara de cristal" width="258" height="308" style="object-position:50% 60%"><span class="ref">Foto de referencia</span>']];

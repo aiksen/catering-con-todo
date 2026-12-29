@@ -48,6 +48,8 @@ textarea{min-height:104px;resize:vertical}input:focus,select:focus,textarea:focu
 footer{background:var(--negro);color:var(--crema)}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}footer .band{padding-block:44px}footer :focus-visible{outline-color:#fff}
 footer .firma{display:block;text-align:center;font-size:15px;margin-top:26px;padding-top:14px;border-top:1px solid #f6e7cf44}
 footer a:not(.logo){padding:10px 0;display:inline-block}
+.conf{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:10px;padding-top:22px;border-top:1px solid #f6e7cf44;text-decoration:none;width:100%}
+.conf span{width:100%;font-size:15px}.conf:hover span{text-decoration:underline;text-underline-offset:5px}.conf img{height:84px;width:auto}.conf .p{height:52px}
 @media(min-width:561px){.tipos a:first-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tipos a:first-child .foto{aspect-ratio:auto;min-height:clamp(300px,29vw,388px)}.tipos a:first-child .txt{justify-content:center;padding:36px clamp(26px,4vw,56px)}.tipos a:first-child h3{font-size:clamp(30px,3.4vw,44px)}.tipos a:first-child b{margin-top:0}}
 @media(max-width:1080px){.tipos{grid-template-columns:repeat(2,minmax(0,1fr))}.foto{aspect-ratio:1}}
 @media(max-width:560px){.tipos{grid-template-columns:minmax(0,1fr)}.foto{aspect-ratio:5/4}}

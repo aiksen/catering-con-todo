@@ -6,19 +6,20 @@
 <meta name="description" content="Catering en Santiago de Chile para rodajes, matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
 <link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=db16f62c">
+<link rel="stylesheet" href="estilo.css?v=6afcfa84">
 </head><body>
 <div class="aviso"><p>Versión de muestra: faltan más fotos reales y parte de los textos es provisional.</p></div>
 <header><a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a>
 <nav aria-label="Principal"><a href="#eventos">Eventos</a><a href="#nosotros">Nosotros</a><a href="clientes.html">Clientes</a></nav>
 <a class="btn" href="#cotizar" aria-label="Cotiza tu evento"><span>Cotiza<span class="mas"> tu evento</span></span></a></header>
 <main>
-<section class="hero" id="inicio"><div><h1>Catering para celebrar con todo</h1>
-<p>Rodajes, empresas, matrimonios, cumpleaños y eventos privados en Santiago de Chile. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
-<div class="links"><a class="btn" href="#cotizar">Cotiza tu evento</a><a href="#trabajos">Ver trabajos</a></div></div>
+<section class="hero" id="inicio"><div><h1>Catering para rodajes, empresas y celebraciones</h1>
+<p>Llevamos la comida a tu locación, oficina o fiesta en Santiago de Chile. Cuéntanos qué necesitas y te preparamos una propuesta.</p>
+<div class="links"><a class="btn" href="#cotizar">Cotiza tu evento</a><a href="#trabajos">Ver trabajos</a></div>
+<a class="conf" href="clientes.html"><span>Han confiado en nosotros</span><img src="img/fabula.png" alt="Fabula" width="757" height="807"><img class="p" src="img/pesco-blanco.svg" alt="Pesco" width="142" height="51"></a></div>
 <div class="mesa"><img src="img/portada-800.jpg" alt="Varias personas brindan sobre una mesa llena de comida, vista desde arriba" width="800" height="1000" fetchpriority="high"><span class="ref">Foto de referencia</span></div></section>
 
-<section class="band" id="eventos"><div class="w"><div class="top"><h2>¿Qué vas a celebrar?</h2><p>Elige tu tipo de evento y empieza a preparar la cotización.</p></div><div class="tipos" id="tipos"></div></div></section>
+<section class="band" id="eventos"><div class="w"><div class="top"><h2>¿Para qué es el catering?</h2><p>Elige el tipo de evento y empieza a preparar la cotización.</p></div><div class="tipos" id="tipos"></div></div></section>
 
 <section class="band oscuro" id="nosotros"><div class="w dos"><div><img src="img/logo.png" alt="Logo de Catering con Todo" width="810" height="813" loading="lazy"></div><div><h2>Una mesa llena y tú, con tus invitados</h2>
 <p>Somos Catering con Todo, especialistas en catering para locaciones de grabación y en servicio de coffee break para empresas.</p>
@@ -30,7 +31,8 @@
 <section class="band" id="trabajos"><div class="w dos ig"><div><h2>Nuestros trabajos</h2><p>Lo último que hemos preparado, directo desde nuestro Instagram.</p><p><a class="btn" href="https://www.instagram.com/cateringcontodo/" target="_blank" rel="noopener">Ver @cateringcontodo</a></p></div>
 <div class="feed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/cateringcontodo/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"><a href="https://www.instagram.com/cateringcontodo/" target="_blank" rel="noopener"><img src="img/icono.png" alt="" width="276" height="160"><b>@cateringcontodo</b><span>Mira nuestras fotos en Instagram</span></a></blockquote></div></div></section>
 
-<section class="band coral"><div class="w opi"><h2>Lo que dicen los clientes</h2><p>Este espacio está reservado para opiniones reales, con el nombre y el evento de cada cliente.</p></div></section>
+<!-- Oculta hasta tener opiniones reales: quitar "hidden" para mostrarla -->
+<section class="band coral" hidden><div class="w opi"><h2>Lo que dicen los clientes</h2><p>Este espacio está reservado para opiniones reales, con el nombre y el evento de cada cliente.</p></div></section>
 
 <section class="band cielo" id="cotizar"><div class="w dos"><div><h2>Cotiza tu evento</h2><p>Rellena lo que sepas y se abrirá WhatsApp con tu mensaje listo para enviar.</p><p>¿Prefieres escribir directamente? <a href="https://wa.me/56998206325" target="_blank" rel="noopener"><b>+56 9 9820 6325</b></a></p></div>
 <div><form id="f"><label class="all" for="tipo">Tipo de evento<select id="tipo"></select></label>
@@ -46,7 +48,7 @@
 const $=i=>document.getElementById(i);
 const T=[['Rodajes y producciones','Catering en locaciones de grabación','Comida para el equipo, directo en la locación. Hemos atendido rodajes con Fabula.','<img src="img/rodajes.jpg" alt="Dos personas sentadas en el pasto entre moáis, en un rodaje" width="839" height="466" style="object-position:12% 50%">'],
 ['Matrimonios','Matrimonios y recepciones','Del cóctel a la torta, con un menú pensado para los dos.','<img src="img/matrimonios.jpg" alt="Mesas redondas con flores y luces al atardecer" width="260" height="309" style="object-position:50% 100%"><span class="ref">Foto de referencia</span>'],
-['Empresas','Eventos y reuniones','Desayunos, almuerzos de equipo y lanzamientos.','<img src="img/empresas.jpg" alt="Mesa larga servida para un almuerzo de empresa, con platos, copas y cubiertos" width="798" height="815">'],
+['Empresas','Coffee break y reuniones','Coffee breaks, desayunos, almuerzos de equipo y lanzamientos.','<img src="img/empresas.jpg" alt="Mesa larga servida para un almuerzo de empresa, con platos, copas y cubiertos" width="798" height="815">'],
 ['Cumpleaños','Cumpleaños y fiestas','Comida para compartir, en casa o donde lo celebres.','<img src="img/cumpleanos.jpg" alt="Torta de chocolate con virutas" width="548" height="548" style="object-position:60% 50%"><span class="ref">Foto de referencia</span>'],
 ['Eventos privados','Celebraciones y cenas privadas','Aniversarios, cenas y reuniones con familia o amigos.','<img src="img/privados.jpg" alt="Mesa servida en un comedor con lámpara de cristal" width="258" height="308" style="object-position:50% 60%"><span class="ref">Foto de referencia</span>']];
 $('tipos').innerHTML=T.map(([t,h,d,foto])=>`<a href="#cotizar" data-t="${t}"><span class="foto">${foto}</span><span class="txt"><span class="tag">${t}</span><h3>${h}</h3><p>${d}</p><b>Cotizar</b></span></a>`).join('');

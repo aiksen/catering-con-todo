@@ -11,3 +11,5 @@ Son dos páginas, `index.html` y `clientes.html`, que comparten `estilo.css` y e
 - Opiniones reales de clientes
 
 El formulario abre WhatsApp (+56 9 9820 6325) con el mensaje escrito; el cliente pulsa enviar.
+
+Al cambiar `estilo.css`, cambia también el `?v=` de su enlace en las dos páginas, para que los navegadores no usen la versión anterior.

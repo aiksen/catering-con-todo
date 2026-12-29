@@ -71,3 +71,5 @@ nav a[aria-current]{color:var(--coral);text-decoration:underline;text-underline-
 @media(max-width:680px){.cli{grid-template-columns:minmax(0,1fr)}}
 a[href^="https://wa.me"]{white-space:nowrap}
 .oscuro .lema{font-size:22px;font-weight:700;color:var(--naranja);margin-bottom:10px}
+.redes{display:flex;gap:14px}footer .redes a{display:grid;place-items:center;width:52px;height:52px;padding:0;border:1px solid #f6e7cf66;border-radius:50%}
+.redes svg{width:26px;height:26px;fill:currentColor}.redes a:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}

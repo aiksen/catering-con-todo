@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Catering con Todo</title>
-<meta name="claude:search" content="Web de presentación de Catering con Todo, catering en Santiago de Chile: tipos de eventos, forma de trabajar, publicaciones de Instagram y formulario para preparar una cotización. Versión de muestra con mesa ilustrada y los colores del logo: negro, coral, celeste y naranja.">
+<meta name="claude:search" content="Web de presentación de Catering con Todo, catering en Santiago de Chile: tipos de eventos, forma de trabajar, publicaciones de Instagram y formulario para preparar una cotización. Versión de muestra con fotos de comida y los colores del logo: negro, coral, celeste y naranja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Catering en Santiago de Chile para rodajes, matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
 <link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=c645b866">
+<link rel="stylesheet" href="estilo.css?v=f1035bb4">
 </head><body>
 <div class="aviso"><p>Versión de muestra: faltan más fotos reales y parte de los textos es provisional.</p></div>
 <header><a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a>
@@ -16,7 +16,7 @@
 <section class="hero" id="inicio"><div><h1>Catering para celebrar con todo</h1>
 <p>Rodajes, empresas, matrimonios, cumpleaños y eventos privados en Santiago de Chile. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
 <div class="links"><a class="btn" href="#cotizar">Cotiza tu evento</a><a href="#trabajos">Ver trabajos</a></div></div>
-<div class="mesa" id="mesa"></div></section>
+<div class="mesa"><img src="img/portada.jpg" alt="Varias personas brindan sobre una mesa llena de comida, vista desde arriba" width="443" height="550" fetchpriority="high"><span class="ref">Foto de referencia</span></div></section>
 
 <section class="band" id="eventos"><div class="w"><div class="top"><h2>¿Qué vas a celebrar?</h2><p>Elige tu tipo de evento y empieza a preparar la cotización.</p></div><div class="tipos" id="tipos"></div></div></section>
 
@@ -43,32 +43,7 @@
 <footer><div class="band"><div class="w"><a class="logo" href="#inicio" style="margin:0"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a><a href="https://wa.me/56998206325" target="_blank" rel="noopener">WhatsApp: +56 9 9820 6325</a><a href="https://www.instagram.com/cateringcontodo/">Instagram: @cateringcontodo</a><a href="#cotizar">Cotiza tu evento</a></div><p class="w firma"><a href="https://aiksen.github.io/blankastudios/" target="_blank" rel="noopener">© Blanka Studios 2026</a></p></div></footer>
 <script>
 {
-const $=i=>document.getElementById(i), V='#0d0e10';
-const c=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
-const p=(d,f,e='')=>`<path d="${d}" fill="${f}" ${e}/>`;
-const g=(x,y,s,a,k)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})">${k}</g>`;
-// reparte n piezas en espiral dentro de un radio
-const rep=(n,R,fn)=>Array.from({length:n},(_,i)=>{const r=R*Math.sqrt((i+.5)/n),a=i*2.4;return g((r*Math.cos(a)).toFixed(1),(r*Math.sin(a)).toFixed(1),1,(i*77)%360,fn(i))}).join('');
-const som=(r=100)=>c(9,12,r,V,'opacity=".28"');
-const plato=k=>som()+c(0,0,100,'#fff')+c(0,0,78,'#eadfe3')+c(2,3,75,'#f8f3f4')+k;
-const hoja=f=>p('M-26 0C-16-22 14-24 28 0C14 20-14 22-26 0Z',f)+p('M-22 0Q0-5 24 0','none','stroke="#fff" stroke-width="2" opacity=".45"');
-const tomate=c(0,0,14,'#d42a1c')+c(-1,-1,10.5,'#f2604b')+[0,120,240].map(a=>g(0,0,1,a,`<ellipse cx="5.5" cy="0" rx="3.4" ry="2.4" fill="#ffc9a3"/>`)).join('');
-const limon=c(0,0,17,'#f2b400')+c(0,0,14,'#fff3b8')+[0,60,120,180,240,300].map(a=>g(0,0,1,a,p('M2 0L12-5Q14 0 12 5Z','#ffd84a'))).join('');
-const gamba=p('M-16 10C-24-14 8-26 20-6','none','stroke="#d9532f" stroke-width="13" stroke-linecap="round"')+p('M-16 9C-22-13 8-24 19-6','none','stroke="#ff9468" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 9"')+p('M-17 10l-11 9 4-13z','#d9532f');
-const D={
-ensalada:plato(rep(20,62,i=>hoja(['#3f8f3a','#6db33f','#2f7233','#93c94e'][i%4]))+rep(8,54,()=>tomate)+rep(9,50,i=>i%2?`<rect x="-7" y="-7" width="14" height="14" rx="3" fill="#fff"/>`:c(0,0,5,'#5a1f4a'))),
-arroz:som(104)+`<rect x="-128" y="-15" width="256" height="30" rx="15" fill="#2a2226"/>`+c(0,0,102,'#2a2226')+c(0,0,92,'#5a4c50')+c(2,3,88,'#f0a51e')+rep(150,82,i=>`<rect x="-4" y="-1.6" width="8" height="3.2" rx="1.6" fill="${i%3?'#ffd05a':'#dc8a12'}"/>`)+rep(22,78,i=>i%2?c(0,0,4.5,'#5fa83a'):`<rect x="-13" y="-3.5" width="26" height="7" rx="3" fill="#c9281b"/>`)+[0,60,120,180,240,300].map(a=>g(0,0,1,a,g(46,0,1.05,80,gamba))).join('')+[30,150,270].map(a=>g(0,0,1,a,g(68,0,.95,0,limon))).join('')+rep(5,14,()=>g(0,0,.5,0,hoja('#3f8f3a'))),
-canapes:`<rect x="-111" y="-71" width="240" height="166" rx="14" fill="${V}" opacity=".28"/><rect x="-120" y="-83" width="240" height="166" rx="14" fill="#8f5a32"/><rect x="-120" y="-83" width="240" height="160" rx="14" fill="#c08049"/>`+[-40,0,40].map(y=>p(`M-108 ${y}Q0 ${y+9} 108 ${y-4}`,'none','stroke="#a4683a" stroke-width="2.5"')).join('')+[0,1,2].flatMap(f=>[0,1,2,3].map(k=>{const t=(f+k)%3;return g(-81+k*54,-52+f*50,1,k*40,c(3,5,21,V,'opacity=".3"')+c(0,0,21,'#d99a4e')+c(-1,-1,17,['#fff','#cfe08a','#fff1cf'][t])+[tomate,g(0,0,.62,0,gamba),c(0,0,8,'#5a1f4a')+c(-2,-2,3,'#a56a92')+g(9,7,.28,30,hoja('#3f8f3a'))][t])})).join(''),
-fruta:plato(c(4,6,72,V,'opacity=".18"')+c(0,0,72,'#c67a2e')+c(0,0,66,'#e6a350')+c(0,0,59,'#fff0b8')+Array.from({length:14},(_,i)=>g(0,0,1,i*360/14,g(48,0,1,0,p('M-11 0C-9-11 6-12 13 0C6 12-9 11-11 0Z','#d42a1c')+c(-2,-3,1.3,'#ffd9a0')+c(3,2,1.3,'#ffd9a0')))).join('')+Array.from({length:7},(_,i)=>g(0,0,1,i*360/7,g(26,0,1,0,c(0,0,11,'#6db33f')+c(0,0,4,'#f3f7cf')+c(0,0,8,'none','stroke="#2b3a14" stroke-width="2" stroke-dasharray="1.5 4"')))).join('')+rep(6,10,()=>c(0,0,6.5,'#40306e')+c(-2,-2,2,'#8f7fc0'))),
-brochetas:plato([-42,-14,14,42].map((y,j)=>g(j%2*6,y,1,-4,p('M-92 0H92','none','stroke="#b98a55" stroke-width="4" stroke-linecap="round"')+[-48,-24,0,24,48].map((x,i)=>{const k=(i+j)%3;return k==1?c(x,0,12,'#d42a1c')+c(x-3,-4,3.5,'#ff8b76'):`<rect x="${x-11}" y="-12" width="22" height="24" rx="6" fill="${k?'#ffb52e':'#9a4f24'}"/><path d="M${x-6}-8v14M${x+3}-8v14" stroke="${k?'#e08a12':'#6d3213'}" stroke-width="3"/>`}).join(''))).join('')),
-pan:som(92)+c(0,0,92,'#a8682f')+c(0,0,86,'none','stroke="#d99a4e" stroke-width="9" stroke-dasharray="15 6"')+c(0,0,78,'#fff')+c(0,0,78,'#d42a1c','opacity=".12"')+[[-30,-28],[32,-30],[-38,28],[30,34],[0,0]].map(([x,y],i)=>g(x,y,1,i*50,`<ellipse cx="3" cy="5" rx="37" ry="25" fill="${V}" opacity=".22"/><ellipse rx="37" ry="25" fill="#cf8433"/><ellipse cx="-3" cy="-4" rx="30" ry="17" fill="#eeb05c"/><path d="M-14-13l8 18M0-15l8 18M14-13l6 15" stroke="#fff0cf" stroke-width="4" stroke-linecap="round"/>`)).join(''),
-olivas:som(98)+c(0,0,100,'#1f6fb5')+c(0,0,84,'#154f86')+rep(17,66,i=>`<ellipse rx="18" ry="14" fill="${i%3?'#7d9a2b':'#4b1f3c'}"/><ellipse cx="-4" cy="-5" rx="7" ry="4" fill="#fff" opacity=".3"/>`+(i%3?c(14,0,4.5,'#d42a1c'):'')),
-copa:som(88)+c(0,0,92,'#fff','opacity=".55"')+c(0,0,74,'#8e1238')+c(6,8,62,'#ab1c49')+p('M-50-30A60 60 0 0 1-8-58','none','stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"')+c(0,0,90,'none','stroke="#fff" stroke-width="5"')};
-let n=0;
-const tela=(a,b,s=40)=>{const i='t'+n++;return `<defs><pattern id="${i}" width="${s*2}" height="${s*2}" patternUnits="userSpaceOnUse"><rect width="${s*2}" height="${s*2}" fill="${a}"/><path d="M0 0H${s}V${s*2}H0ZM0 0H${s*2}V${s}H0Z" fill="${b}" fill-opacity=".5"/><rect width="${s}" height="${s}" fill="${b}"/></pattern></defs><rect x="-900" y="-900" width="2700" height="2700" fill="url(#${i})"/>`};
-const cub=`<g opacity=".28" transform="translate(5 7)" fill="${V}"><rect x="-4" y="0" width="8" height="90" rx="4"/></g><rect x="-4" y="0" width="8" height="90" rx="4" fill="#e9e3e6"/><path d="M-14-62V-18Q-14 4 0 4T14-18V-62H9V-24H3V-62H-3V-24H-9V-62Z" fill="#fff"/>`;
-const svg=(vb,k,t)=>`<svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" ${t?`role="img" aria-label="${t}"`:'aria-hidden="true"'}>${k}</svg>`;
-$('mesa').innerHTML=svg('0 0 760 680',tela('#fff3e2','#ff7360',42)+g(380,335,1.55,-12,D.arroz)+g(110,140,1.12,10,D.ensalada)+g(655,120,1.12,0,D.fruta)+g(120,560,1.1,14,D.canapes)+g(640,560,1.2,20,D.brochetas)+g(385,75,.62,0,D.olivas)+g(385,620,.72,0,D.pan)+g(85,345,.55,0,D.copa)+g(690,335,.55,0,D.copa)+g(515,105,.85,12,cub)+g(500,600,.85,-10,cub),'Ilustración de una mesa llena vista desde arriba, con arroz, ensalada, canapés, brochetas, pan y tarta de fruta');
+const $=i=>document.getElementById(i);
 const T=[['Rodajes y producciones','Catering en locaciones de grabación','Comida para el equipo, directo en la locación. Hemos atendido rodajes con Fabula.','<img src="img/rodajes.jpg" alt="Dos personas sentadas en el pasto entre moáis, en un rodaje" width="839" height="466" style="object-position:12% 50%">'],
 ['Matrimonios','Matrimonios y recepciones','Del cóctel a la torta, con un menú pensado para los dos.','<img src="img/matrimonios.jpg" alt="Mesas redondas con flores y luces al atardecer" width="260" height="309" style="object-position:50% 100%"><span class="ref">Foto de referencia</span>'],
 ['Empresas','Eventos y reuniones','Desayunos, almuerzos de equipo y lanzamientos.','<img src="img/empresas.jpg" alt="Mesa larga servida para un almuerzo de empresa, con platos, copas y cubiertos" width="798" height="815">'],

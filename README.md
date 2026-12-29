@@ -6,7 +6,7 @@ Son dos páginas, `index.html` y `clientes.html`, que comparten `estilo.css` y e
 
 ## Pendiente de sustituir
 
-- Fotos de matrimonios, cumpleaños y eventos privados (las actuales son de referencia, no propias)
+- Fotos de portada, matrimonios, cumpleaños y eventos privados (las actuales son de referencia, no propias)
 - Opiniones reales de clientes
 
 El formulario abre WhatsApp (+56 9 9820 6325) con el mensaje escrito; el cliente pulsa enviar.

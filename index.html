@@ -1,94 +1,94 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Catering con Todo</title>
-<meta name="claude:search" content="Web de presentación de una empresa de catering: tipos de eventos, forma de trabajar, galería de trabajos y formulario para preparar una petición de presupuesto. Versión de muestra con mesa ilustrada en amarillo, rojo tomate y granate.">
+<meta name="claude:search" content="Web de presentación de Catering con Todo, catering en Santiago de Chile: tipos de eventos, forma de trabajar, galería y formulario para preparar una cotización. Versión de muestra con mesa ilustrada y los colores del logo: negro, coral, celeste y naranja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Catering para bodas, empresas, cumpleaños y celebraciones familiares. Mira los trabajos y pide presupuesto.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Catering en Santiago de Chile para matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
+<link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--sol:#ffc531;--vino:#430d27;--tomate:#d42a1c;--blanco:#fff;--rosa:#ffd3d6}
+:root{--negro:#0d0e10;--marino:#232c52;--coral:#ff7360;--cielo:#74c5cf;--naranja:#ff9f1c;--crema:#f6e7cf}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;color-scheme:light;background:var(--blanco);color:var(--vino);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,5vw,64px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:26px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--negro);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;text-transform:uppercase;margin:0;text-wrap:balance}
+h1{font-size:clamp(48px,6.4vw,88px)}h2{font-size:clamp(38px,4.8vw,62px)}h3{font-size:30px}
 p{margin:0;max-width:62ch}a{color:inherit}svg{display:block}
 .w{max-width:1240px;margin:auto}.band{padding:clamp(52px,7vw,96px) max(5vw,18px)}
-.btn,.logo{white-space:nowrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:99px;background:var(--tomate);color:#fff;font:700 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#b01f13}.btn.alt{background:var(--vino)}.btn.alt:hover{background:#651a3d}
-:focus-visible{outline:3px solid var(--vino);outline-offset:3px}
+.btn,.logo{white-space:nowrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:99px;background:var(--naranja);color:var(--negro);font:700 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffb64f}.btn.alt{background:var(--negro);color:#fff}.btn.alt:hover{background:var(--marino)}
+:focus-visible{outline:3px solid var(--negro);outline-offset:3px}
 .nota{font-size:14px;opacity:.85}
-.aviso{background:var(--vino);color:#fff;text-align:center;font-size:14px;padding:8px 18px}.aviso p{max-width:none}
-header{position:sticky;top:0;z-index:5;background:var(--sol);display:flex;align-items:center;gap:26px;padding:10px max(5vw,18px)}
-.logo{font:24px/1 Caprasimo,serif;text-decoration:none;margin-right:auto}
+.aviso{background:var(--crema);color:var(--negro);text-align:center;font-size:14px;padding:8px 18px}.aviso p{max-width:none}
+.mas{white-space:pre}header{position:sticky;top:0;z-index:5;background:var(--negro);color:var(--crema);display:flex;align-items:center;gap:26px;padding:10px max(5vw,18px)}
+.logo{display:flex;align-items:center;gap:12px;font:800 27px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;text-decoration:none;margin-right:auto}.logo img{height:52px;width:auto}.logo i{font-style:normal;color:var(--coral)}header :focus-visible,.hero :focus-visible{outline-color:#fff}
 nav{display:flex;gap:24px}nav a{font-weight:600;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.hero{background:var(--sol);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(680px,82vh)}
+.hero{background:var(--negro);color:var(--crema);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(680px,82vh)}
 .hero>div:first-child{padding:48px 40px 56px max(5vw,calc((100vw - 1240px)/2));align-self:center;display:grid;gap:22px;justify-items:start}
 .hero p{font-size:19px;max-width:40ch}.hero svg{width:100%;height:100%}.mesa{position:relative;overflow:hidden}.mesa svg{position:absolute;inset:0}
 .links{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.links a:not(.btn){font-weight:700;padding:10px 0;text-underline-offset:5px}
 .top{display:grid;gap:12px;margin-bottom:34px}
 .tipos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.tipos a{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--vino);background:var(--c)}
+.tipos a{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--negro);background:var(--c)}
 .tipos svg{width:100%;aspect-ratio:1}.tipos div{padding:20px 22px 24px;display:grid;gap:8px;flex:1;grid-template-rows:auto 1fr auto}
 .tipos b{text-decoration:underline;text-underline-offset:5px}.tipos a:hover svg g{transform:scale(1.05)}.tipos svg g.z{transform-origin:center;transform-box:view-box;transition:transform .35s}
-.rojo{background:var(--tomate);color:#fff}.rojo :focus-visible{outline-color:#fff}
+.oscuro{background:var(--negro);color:var(--crema)}.oscuro img{width:min(100%,440px);height:auto;justify-self:center}.oscuro li h3{color:var(--coral)}
 .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:start}
-.dos>div{display:grid;gap:18px}.rojo p{font-size:18px}
-ol{list-style:none;margin:0;padding:0}ol li{padding:20px 0;border-top:2px solid #ffffff66}ol li:last-child{border-bottom:2px solid #ffffff66}ol h3{margin-bottom:6px}
+.dos>div{display:grid;gap:18px}.oscuro p{font-size:18px}
+ol{list-style:none;margin:0;padding:0}ol li{padding:20px 0;border-top:2px solid #f6e7cf44}ol li:last-child{border-bottom:2px solid #f6e7cf44}ol h3{margin-bottom:6px}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(190px,21vw,280px);gap:16px}
 figure{margin:0;position:relative;border-radius:22px;overflow:hidden}figure svg{width:100%;height:100%}
 figure:nth-child(1){grid-column:span 2;grid-row:span 2}figure:nth-child(4){grid-column:span 2}
 figcaption{position:absolute;left:12px;bottom:12px;right:12px;width:fit-content;background:#fff;border-radius:12px;padding:6px 13px;font-size:15px;font-weight:600;line-height:1.3}
-.rosa{background:var(--rosa)}.opi{display:grid;gap:18px;justify-items:center;text-align:center}
-.sol{background:var(--sol)}
+.coral{background:var(--coral)}.opi{display:grid;gap:18px;justify-items:center;text-align:center}
+.cielo{background:var(--cielo)}
 form{background:#fff;border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 label{display:grid;gap:6px;font-weight:600;align-content:start}.all{grid-column:1/-1}
-input,select,textarea{width:100%;min-height:48px;padding:11px 13px;border:2px solid #b995a5;border-radius:12px;background:#fff;color:var(--vino);font:16px Figtree,sans-serif}
-textarea{min-height:104px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--vino)}
-#listo{display:grid;gap:14px}#listo[hidden]{display:none}#listo textarea{min-height:210px;background:#fff6dd}
-footer{background:var(--vino);color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}footer .band{padding-block:44px}footer :focus-visible{outline-color:#fff}
+input,select,textarea{width:100%;min-height:48px;padding:11px 13px;border:2px solid #8b90a3;border-radius:12px;background:#fff;color:var(--negro);font:16px Figtree,sans-serif}
+textarea{min-height:104px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--negro)}
+#listo{display:grid;gap:14px}#listo[hidden]{display:none}#listo textarea{min-height:210px;background:#fdf6ea}
+footer{background:var(--negro);color:var(--crema)}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}footer .band{padding-block:44px}footer :focus-visible{outline-color:#fff}
 footer a:not(.logo){padding:10px 0;display:inline-block}
 @media(max-width:960px){nav{display:none}.tipos{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.hero,.dos{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero>div:first-child{padding:34px max(5vw,18px) 30px}.mesa{height:340px}.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw}header .btn{padding:8px 16px;font-size:15px;min-height:44px}.logo{font-size:18px}header{gap:12px}}
-@media(max-width:480px){.tipos,form{grid-template-columns:minmax(0,1fr)}.tipos a{flex-direction:row}.tipos svg{width:36%;height:auto;aspect-ratio:auto;flex:none}.tipos div{padding:18px}figcaption{font-size:13px;padding:5px 10px}}
+@media(max-width:760px){.hero,.dos{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero>div:first-child{padding:34px max(5vw,18px) 30px}.mesa{height:340px}.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw}header .btn{padding:8px 16px;font-size:15px;min-height:44px}.logo{font-size:19px;gap:8px}.logo img{height:38px}header{gap:12px}}
+@media(max-width:480px){.mas{display:none}.tipos,form{grid-template-columns:minmax(0,1fr)}.tipos a{flex-direction:row}.tipos svg{width:36%;height:auto;aspect-ratio:auto;flex:none}.tipos div{padding:18px}figcaption{font-size:13px;padding:5px 10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<div class="aviso"><p>Versión de muestra: los textos, servicios e ilustraciones son provisionales.</p></div>
-<header><a class="logo" href="#inicio">Catering con Todo</a>
+<div class="aviso"><p>Versión de muestra: faltan las fotos reales y parte de los textos es provisional.</p></div>
+<header><a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a>
 <nav aria-label="Principal"><a href="#eventos">Eventos</a><a href="#nosotros">Nosotros</a><a href="#trabajos">Trabajos</a></nav>
-<a class="btn" href="#presupuesto">Pide presupuesto</a></header>
+<a class="btn" href="#cotizar" aria-label="Cotiza tu evento"><span>Cotiza<span class="mas"> tu evento</span></span></a></header>
 <main>
 <section class="hero" id="inicio"><div><h1>Catering para celebrar con todo</h1>
-<p>Bodas, empresas, cumpleaños y reuniones familiares. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
-<div class="links"><a class="btn" href="#presupuesto">Pide presupuesto</a><a href="#trabajos">Ver trabajos</a></div></div>
+<p>Matrimonios, empresas, cumpleaños y eventos privados en Santiago de Chile. Cuéntanos qué celebras y preparamos una propuesta para tu mesa.</p>
+<div class="links"><a class="btn" href="#cotizar">Cotiza tu evento</a><a href="#trabajos">Ver trabajos</a></div></div>
 <div class="mesa" id="mesa"></div></section>
 
-<section class="band" id="eventos"><div class="w"><div class="top"><h2>¿Qué vas a celebrar?</h2><p>Elige tu tipo de evento y empieza a preparar el presupuesto.</p></div><div class="tipos" id="tipos"></div></div></section>
+<section class="band" id="eventos"><div class="w"><div class="top"><h2>¿Qué vas a celebrar?</h2><p>Elige tu tipo de evento y empieza a preparar la cotización.</p></div><div class="tipos" id="tipos"></div></div></section>
 
-<section class="band rojo" id="nosotros"><div class="w dos"><div><h2>Una mesa llena y tú, con tus invitados</h2>
-<p>Somos Catering con Todo. Cocinamos para celebraciones y eventos, y adaptamos el menú a cada ocasión, al lugar y al número de personas.</p>
-<p class="nota">Texto provisional. Aquí contaremos la historia real de la empresa: quién cocina, desde cuándo y en qué zona.</p></div>
+<section class="band oscuro" id="nosotros"><div class="w dos"><div><img src="img/logo.png" alt="Logo de Catering con Todo" width="810" height="813" loading="lazy"></div><div><h2>Una mesa llena y tú, con tus invitados</h2>
+<p>Somos Catering con Todo, de Santiago de Chile. Cocinamos para celebraciones y eventos, y adaptamos el menú a cada ocasión, al lugar y al número de personas.</p>
+<p class="nota">Texto provisional. Aquí contaremos la historia real de la empresa: quién cocina y desde cuándo.</p>
 <ol><li><h3>Nos cuentas el evento</h3><p>Fecha, lugar, número de invitados y lo que te gusta comer.</p></li>
-<li><h3>Recibes una propuesta</h3><p>Un menú y un presupuesto para tu evento, que ajustamos contigo.</p></li>
-<li><h3>Llega el día</h3><p>Llevamos la comida y tú disfrutas de la celebración.</p></li></ol></div></section>
+<li><h3>Recibes una propuesta</h3><p>Un menú y una cotización para tu evento, que ajustamos contigo.</p></li>
+<li><h3>Llega el día</h3><p>Llevamos la comida y tú disfrutas de la celebración.</p></li></ol></div></div></section>
 
 <section class="band" id="trabajos"><div class="w"><div class="top"><h2>Nuestros trabajos</h2><p>Mesas, platos y celebraciones. Hay más en <a href="https://www.instagram.com/cateringcontodo/">@cateringcontodo</a>.</p><p class="nota">Las ilustraciones ocupan el sitio de las fotos reales.</p></div><div class="gal" id="gal"></div></div></section>
 
-<section class="band rosa"><div class="w opi"><h2>Lo que dicen los clientes</h2><p>Este espacio está reservado para opiniones reales, con el nombre y el evento de cada cliente.</p></div></section>
+<section class="band coral"><div class="w opi"><h2>Lo que dicen los clientes</h2><p>Este espacio está reservado para opiniones reales, con el nombre y el evento de cada cliente.</p></div></section>
 
-<section class="band sol" id="presupuesto"><div class="w dos"><div><h2>Pide tu presupuesto</h2><p>Rellena lo que sepas. Te preparamos el mensaje para que lo copies y lo envíes por Instagram.</p><p>¿Prefieres escribir directamente? <a href="https://www.instagram.com/cateringcontodo/"><b>@cateringcontodo</b></a></p></div>
+<section class="band cielo" id="cotizar"><div class="w dos"><div><h2>Cotiza tu evento</h2><p>Rellena lo que sepas. Te preparamos el mensaje para que lo copies y lo envíes por Instagram.</p><p>¿Prefieres escribir directamente? <a href="https://www.instagram.com/cateringcontodo/"><b>@cateringcontodo</b></a></p></div>
 <div><form id="f"><label class="all" for="tipo">Tipo de evento<select id="tipo"></select></label>
 <label for="fecha">Fecha<input id="fecha" type="date"></label><label for="pers">Invitados<input id="pers" type="number" min="1" inputmode="numeric" placeholder="50"></label>
-<label for="lugar">Lugar<input id="lugar" placeholder="Ciudad o dirección"></label><label for="nombre">Tu nombre<input id="nombre" autocomplete="name" required></label>
+<label for="lugar">Lugar<input id="lugar" placeholder="Comuna o dirección"></label><label for="nombre">Tu nombre<input id="nombre" autocomplete="name" required></label>
 <label class="all" for="msg">Cuéntanos más<textarea id="msg" placeholder="Tipo de comida, alergias, horario…"></textarea></label>
 <button class="btn all">Preparar mensaje</button>
 <div class="all" id="listo" hidden><label for="texto">Tu mensaje, listo para enviar<textarea id="texto"></textarea></label><div class="links"><button type="button" class="btn alt" id="copiar">Copiar mensaje</button><a href="https://www.instagram.com/cateringcontodo/">Abrir Instagram</a></div><p id="est" role="status" class="nota">Todavía no se ha enviado: cópialo y pégalo en un mensaje de Instagram.</p></div></form></div></div></section>
 </main>
-<footer><div class="band"><div class="w"><a class="logo" href="#inicio" style="margin:0">Catering con Todo</a><a href="https://www.instagram.com/cateringcontodo/">Instagram: @cateringcontodo</a><a href="#presupuesto">Pide presupuesto</a></div></div></footer>
+<footer><div class="band"><div class="w"><a class="logo" href="#inicio" style="margin:0"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a><a href="https://www.instagram.com/cateringcontodo/">Instagram: @cateringcontodo</a><a href="#cotizar">Cotiza tu evento</a></div></div></footer>
 <script>
 {
-const $=i=>document.getElementById(i), V='#430d27';
+const $=i=>document.getElementById(i), V='#0d0e10';
 const c=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
 const p=(d,f,e='')=>`<path d="${d}" fill="${f}" ${e}/>`;
 const g=(x,y,s,a,k)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})">${k}</g>`;
@@ -114,15 +114,15 @@ let n=0;
 const tela=(a,b,s=40)=>{const i='t'+n++;return `<defs><pattern id="${i}" width="${s*2}" height="${s*2}" patternUnits="userSpaceOnUse"><rect width="${s*2}" height="${s*2}" fill="${a}"/><path d="M0 0H${s}V${s*2}H0ZM0 0H${s*2}V${s}H0Z" fill="${b}" fill-opacity=".5"/><rect width="${s}" height="${s}" fill="${b}"/></pattern></defs><rect x="-900" y="-900" width="2700" height="2700" fill="url(#${i})"/>`};
 const cub=`<g opacity=".28" transform="translate(5 7)" fill="${V}"><rect x="-4" y="0" width="8" height="90" rx="4"/></g><rect x="-4" y="0" width="8" height="90" rx="4" fill="#e9e3e6"/><path d="M-14-62V-18Q-14 4 0 4T14-18V-62H9V-24H3V-62H-3V-24H-9V-62Z" fill="#fff"/>`;
 const svg=(vb,k,t)=>`<svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" ${t?`role="img" aria-label="${t}"`:'aria-hidden="true"'}>${k}</svg>`;
-$('mesa').innerHTML=svg('0 0 760 680',tela('#ffffff','#e2503f',42)+g(380,335,1.55,-12,D.arroz)+g(110,140,1.12,10,D.ensalada)+g(655,120,1.12,0,D.fruta)+g(120,560,1.1,14,D.canapes)+g(640,560,1.2,20,D.brochetas)+g(385,75,.62,0,D.olivas)+g(385,620,.72,0,D.pan)+g(85,345,.55,0,D.copa)+g(690,335,.55,0,D.copa)+g(515,105,.85,12,cub)+g(500,600,.85,-10,cub),'Ilustración de una mesa llena vista desde arriba, con arroz, ensalada, canapés, brochetas, pan y tarta de fruta');
-const T=[['Bodas','Del aperitivo a la tarta, con un menú pensado para los dos.','#ffd3d6','tarta','#ffb9c0'],['Empresas','Desayunos, comidas de equipo, reuniones y presentaciones.','#ffc531','canapes','#ffb000'],['Cumpleaños y fiestas','Comida para compartir, en casa o donde lo celebres.','#cfe3f7','brochetas','#a9cdf0'],['Celebraciones familiares','Bautizos, comuniones, aniversarios y comidas de domingo.','#dcebb4','arroz','#c3dc85']];
-$('tipos').innerHTML=T.map(([t,d,a,k,b])=>`<a href="#presupuesto" data-t="${t}" style="--c:${a}">${svg('0 0 300 300',tela(a,b,30)+`<g class="z">${g(150,150,k=='canapes'||k=='arroz'?1:1.18,-8,D[k])}</g>`)}<div><h3>${t}</h3><p>${d}</p><b>Pedir presupuesto</b></div></a>`).join('');
-const G=[['Mesa de una celebración','0 0 600 600',tela('#cfe3f7','#8fbde8',45)+g(300,300,1.75,0,D.arroz)+g(70,90,1.05,0,D.ensalada)+g(545,70,.9,0,D.pan)+g(545,520,1.1,30,D.brochetas)+g(70,480,.65,0,D.copa)],['Tarta de boda','0 0 300 300',tela('#ffd3d6','#ff9da8',30)+g(150,140,1.2,0,D.tarta)],['Ensalada','0 0 300 300',tela('#fff','#ffc531',30)+g(150,140,1.2,0,D.ensalada)],['Canapés para empresa','0 0 640 300',tela('#dcebb4','#a9c95c',36)+g(200,150,1.15,-6,D.canapes)+g(465,140,1.05,0,D.olivas)+g(610,60,.55,0,D.copa)+g(610,240,.55,0,D.copa)]];
+$('mesa').innerHTML=svg('0 0 760 680',tela('#fff3e2','#ff7360',42)+g(380,335,1.55,-12,D.arroz)+g(110,140,1.12,10,D.ensalada)+g(655,120,1.12,0,D.fruta)+g(120,560,1.1,14,D.canapes)+g(640,560,1.2,20,D.brochetas)+g(385,75,.62,0,D.olivas)+g(385,620,.72,0,D.pan)+g(85,345,.55,0,D.copa)+g(690,335,.55,0,D.copa)+g(515,105,.85,12,cub)+g(500,600,.85,-10,cub),'Ilustración de una mesa llena vista desde arriba, con arroz, ensalada, canapés, brochetas, pan y tarta de fruta');
+const T=[['Matrimonios','Del cóctel a la torta, con un menú pensado para los dos.','#ffc4bb','tarta','#ff9d8f'],['Empresas','Desayunos, almuerzos de equipo, reuniones y lanzamientos.','#ffc26b','canapes','#ff9f1c'],['Cumpleaños','Comida para compartir, en casa o donde lo celebres.','#b4e1e6','brochetas','#74c5cf'],['Eventos privados','Aniversarios, cenas y reuniones con familia o amigos.','#f6e7cf','arroz','#e6cfa6']];
+$('tipos').innerHTML=T.map(([t,d,a,k,b])=>`<a href="#cotizar" data-t="${t}" style="--c:${a}">${svg('0 0 300 300',tela(a,b,30)+`<g class="z">${g(150,150,k=='canapes'||k=='arroz'?1:1.18,-8,D[k])}</g>`)}<div><h3>${t}</h3><p>${d}</p><b>Cotizar</b></div></a>`).join('');
+const G=[['Mesa de una celebración','0 0 600 600',tela('#b4e1e6','#74c5cf',45)+g(300,300,1.75,0,D.arroz)+g(70,90,1.05,0,D.ensalada)+g(545,70,.9,0,D.pan)+g(545,520,1.1,30,D.brochetas)+g(70,480,.65,0,D.copa)],['Torta de matrimonio','0 0 300 300',tela('#ffd5ce','#ff8d7d',30)+g(150,140,1.2,0,D.tarta)],['Ensalada','0 0 300 300',tela('#fff','#ffb03f',30)+g(150,140,1.2,0,D.ensalada)],['Canapés para empresa','0 0 640 300',tela('#f6e7cf','#e2c793',36)+g(200,150,1.15,-6,D.canapes)+g(465,140,1.05,0,D.olivas)+g(610,60,.55,0,D.copa)+g(610,240,.55,0,D.copa)]];
 $('gal').innerHTML=G.map(([t,v,k])=>`<figure>${svg(v,k,'Ilustración: '+t)}<figcaption>${t}</figcaption></figure>`).join('');
 $('tipo').innerHTML=[...T.map(t=>t[0]),'Otro evento'].map(t=>`<option>${t}</option>`).join('');
 $('tipos').addEventListener('click',e=>{const a=e.target.closest('a');if(a)$('tipo').value=a.dataset.t});
 $('f').addEventListener('submit',e=>{e.preventDefault();const v=i=>$(i).value.trim(),f=v('fecha').split('-').reverse().join('/');
-$('texto').value=['Hola, me gustaría pedir presupuesto para un evento.','','Evento: '+v('tipo'),f&&'Fecha: '+f,v('pers')&&'Invitados: '+v('pers'),v('lugar')&&'Lugar: '+v('lugar'),v('msg')&&'Detalles: '+v('msg'),'','Gracias,',v('nombre')].filter((x,i)=>x||i==1||i==7).join('\n');
+$('texto').value=['Hola, me gustaría pedir una cotización para un evento.','','Evento: '+v('tipo'),f&&'Fecha: '+f,v('pers')&&'Invitados: '+v('pers'),v('lugar')&&'Lugar: '+v('lugar'),v('msg')&&'Detalles: '+v('msg'),'','Gracias,',v('nombre')].filter((x,i)=>x||i==1||i==7).join('\n');
 $('listo').hidden=false;$('est').textContent='Todavía no se ha enviado: cópialo y pégalo en un mensaje de Instagram.';$('texto').focus()});
 $('copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('texto').value);$('est').textContent='Mensaje copiado. Ahora pégalo en Instagram.'}catch{$('texto').select();$('est').textContent='No se pudo copiar solo. El texto está seleccionado: cópialo a mano.'}});
 }

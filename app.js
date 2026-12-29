@@ -31,6 +31,36 @@ addEventListener("hashchange", () => elige(location.hash));
 addEventListener("pageshow", () => elige(location.hash));
 elige(location.hash);
 
+/* ---------- Nombre ---------- */
+// Se comparan palabras completas, nunca trozos, para no rechazar nombres reales.
+const NUNCA = new Set(("weon weona weones hueon hueona huevon huevona guevon guevona aweonao aweona aweonado aweonada ahueonao ahueona "
+  + "ahuevonado ahuevonada ctm csm conchetumare conchatumadre conchesumare conchasumadre culiao culia culiado culiada qliao qlia "
+  + "ql maricon puta puto putas putos mierda culo caca pene vagina pichula pajero cagon chupalo chupala chupame chupa").split(" "));
+// También son nombres o apellidos: solo se rechazan si no hay otro nombre al lado.
+const SOLAS_NO = new Set("pico gay concha tula verga poto chucha raja zorra perra".split(" "));
+const RELLENO = new Set("el la los las un una soy muy tu mi don dona".split(" "));
+
+const nombreValido = nombre => {
+  // Letras de cualquier idioma, tildes, espacios, guiones, apóstrofos, puntos y algún número.
+  if (!/^\p{L}[\p{L}\p{M}\d .,&'’´`\-]*$/u.test(nombre)) return false;
+  if ((nombre.match(/\p{L}/gu) || []).length < 2 || (nombre.match(/\d/g) || []).length > 4) return false;
+  if (/(\p{L})\1{3,}/iu.test(nombre)) return false;
+
+  const cifras = { 0: "o", 1: "i", 3: "e", 4: "a", 5: "s", 7: "t" };
+  const base = nombre.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/(\p{L})\1{2,}/gu, "$1");
+  let palabras = base.split(/[^\p{L}\d]+/u).filter(Boolean)
+    .map(p => /\d/.test(p) && /\p{L}\d+\p{L}/u.test(p) ? p.replace(/[013457]/g, d => cifras[d]) : p.replace(/\d+$/, ""))
+    .filter(Boolean);
+  // "p i c o" se lee como una sola palabra.
+  if (palabras.length > 2 && palabras.every(p => p.length === 1)) palabras = [palabras.join("")];
+
+  if (palabras.some(p => NUNCA.has(p))) return false;
+  if (/\bconch[ae] (de |e )?(tu|su) ma(d?re)\b/.test(palabras.join(" "))) return false;
+  const propias = palabras.filter(p => !RELLENO.has(p));
+  return propias.length > 0 && !propias.every(p => SOLAS_NO.has(p));
+};
+$("nombre").addEventListener("input", () => $("nombre").setCustomValidity(""));
+
 $("f").addEventListener("submit", e => {
   e.preventDefault();
   // Se vuelve a comprobar todo aquí: los límites del HTML se pueden quitar.
@@ -42,7 +72,11 @@ $("f").addEventListener("submit", e => {
   const invitados = Number.isInteger(n) && n >= 1 && n <= 5000 ? n : 0;
   const lugar = linea("lugar", 100), nombre = linea("nombre", 60);
   const detalles = limpia($("msg").value, 600).replace(/\n{3,}/g, "\n\n");
-  if (!nombre) { $("nombre").value = ""; $("nombre").reportValidity(); return; }
+  if (!nombreValido(nombre)) {
+    $("nombre").setCustomValidity("Escribe tu nombre o sobrenombre.");
+    $("nombre").reportValidity();
+    return;
+  }
 
   const datos = ["Evento: " + tipo];
   if (fecha) datos.push("Fecha: " + fecha);

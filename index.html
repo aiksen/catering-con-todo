@@ -8,7 +8,7 @@
 <meta name="description" content="Catering en Santiago de Chile para rodajes, matrimonios, empresas, cumpleaños y eventos privados. Mira los trabajos y cotiza tu evento.">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="estilo.css?v=e25b0ca9">
-<script defer src="app.js?v=c94e9b52"></script>
+<script defer src="app.js?v=19a4b560"></script>
 </head><body>
 <div class="aviso"><p>Versión de muestra: faltan más fotos reales y parte de los textos es provisional.</p></div>
 <header><a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="276" height="160"><span>Catering <i>con Todo</i></span></a>
@@ -45,7 +45,7 @@
 <section class="band cielo" id="cotizar"><i class="ancla" id="cotizar-rodajes"></i><i class="ancla" id="cotizar-matrimonios"></i><i class="ancla" id="cotizar-empresas"></i><i class="ancla" id="cotizar-cumpleanos"></i><i class="ancla" id="cotizar-privados"></i><div class="w dos"><div><h2>Cotiza tu evento</h2><p>Rellena lo que sepas y se abrirá WhatsApp con tu mensaje listo para enviar.</p><p>¿Prefieres escribir directamente? <a href="https://wa.me/56998206325" target="_blank" rel="noopener noreferrer"><b>+56 9 9820 6325</b></a></p></div>
 <div><form id="f" autocomplete="on"><label class="all" for="tipo">Tipo de evento<select id="tipo" required><option data-k="rodajes">Rodajes y producciones</option><option data-k="matrimonios">Matrimonios</option><option data-k="empresas">Empresas y coffee break</option><option data-k="cumpleanos">Cumpleaños</option><option data-k="privados">Eventos privados</option><option>Otro evento</option></select><span class="elegido" id="elegido" role="status" hidden></span></label>
 <label for="fecha">Fecha<input id="fecha" type="date"></label><label for="pers">Invitados<input id="pers" type="number" min="1" max="5000" step="1" inputmode="numeric" placeholder="50"></label>
-<label for="lugar">Lugar<input id="lugar" maxlength="100" placeholder="Comuna o dirección"></label><label for="nombre">Tu nombre<input id="nombre" maxlength="60" autocomplete="name" required></label>
+<label for="lugar">Lugar<input id="lugar" maxlength="100" placeholder="Comuna o dirección"></label><label for="nombre">Tu nombre<input id="nombre" placeholder="Nombre o sobrenombre" maxlength="60" autocomplete="name" required></label>
 <label class="all" for="msg">Cuéntanos más<textarea id="msg" maxlength="600" placeholder="Tipo de comida, alergias, horario…"></textarea></label>
 <button class="btn all">Enviar por WhatsApp</button>
 <p class="all" id="listo" role="status" hidden>Tu mensaje está listo: pulsa enviar en WhatsApp. Si no se abrió, <a id="abrir" target="_blank" rel="noopener noreferrer"><b>ábrelo aquí</b></a>.</p></form></div></div></section>
